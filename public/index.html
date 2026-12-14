@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Isak’s personal portfolio: poems, fiction and a little about me.">
+<meta name="color-scheme" content="light dark">
+<title>Isak — Words &amp; Worlds</title>
+<script>try{if(localStorage.getItem('isak-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a href="./" class="wordmark" aria-label="Isak, home">isak<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="/poems">Poems</a>
+    <a href="/about">About me</a>
+    <a href="/fiction">Fiction</a>
+  </nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch to dark theme" title="Switch theme">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14a8.7 8.7 0 0 1-10.5-10.5A8.8 8.8 0 1 0 20.5 14Z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+  </button>
+</header>
+<main>
+  <section class="hero" aria-labelledby="heading">
+    <div class="hero-content">
+      <p class="hand intro">Hello, I'm</p>
+      <h1 id="heading">Isak<span>.</span></h1>
+      <div class="green-line"></div>
+      <p class="statement">A place for words,<br>thoughts &amp; <em>imagined worlds.</em></p>
+      <p class="description">A personal collection of poetry, fiction and the things that occupy my mind.</p>
+      <a href="#explore" class="read">Explore my writing</a>
+    </div>
+    <figure class="hero-art">
+      <div class="image-wrap"><img src="assets/quiet-room.webp" alt="Black and white fine art photograph of a quiet room with sunlight filtering through a curtain."></div>
+      <figcaption>In the quiet between words.</figcaption>
+    </figure>
+  </section>
+  <section class="explore" id="explore" aria-label="Explore the portfolio">
+    <div class="section-heading"><h2>My writing &amp; me</h2><span class="hand">Take a look.</span></div>
+    <div class="entries">
+      <a class="entry" href="/poems" id="poems"><h3>Poems<span>.</span></h3><p>Verses, fragments and observations.</p><span class="entry-action">Read poetry</span></a>
+      <a class="entry" href="/about" id="about"><h3>About me<span>.</span></h3><p>A little more about the person behind the words.</p><span class="entry-action">Get to know me</span></a>
+      <a class="entry" href="/fiction" id="fiction"><h3>Fiction<span>.</span></h3><p>Stories, characters and worlds beyond this one.</p><span class="entry-action">Explore fiction</span></a>
+    </div>
+  </section>
+</main>
+<footer><a href="./" class="wordmark" aria-label="Isak, home">isak<span>.</span></a><p>Personal portfolio</p><a href="/login" class="home-signin">Sign in</a><a href="#top" id="back-top">Back to top</a></footer>
+<dialog id="coming"><div class="dialog-inner"><button class="close" aria-label="Close" type="button">×</button><p class="hand">A work in progress</p><h2 id="coming-title"></h2><p>This page will be added once the homepage design is finalized.</p><button type="button" class="read dialog-back">Back to the homepage</button></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>

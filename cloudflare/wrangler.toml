@@ -1,0 +1,10 @@
+name = "isak-portfolio-db"
+main = "index.js"
+compatibility_date = "2025-04-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "isak-portfolio"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
